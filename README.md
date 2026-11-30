@@ -30,11 +30,11 @@ The skills live in [`plugins/nestjs/skills/`](plugins/nestjs/skills). Install th
 npx @nestjs/skills add
 ```
 
-copies every skill into `.agents/skills/`, which Codex and Cursor read. Choose where with `--agent`:
+copies every skill into `.agents/skills/`, which Codex, Cursor and Devin read. Choose where with `--agent`:
 
 | `--agent` | Folder | Read by |
 | --- | --- | --- |
-| `agents` (default) | `.agents/skills/` | Codex, Cursor and other Agent Skills readers |
+| `agents` (default) | `.agents/skills/` | Codex, Cursor, Devin and other Agent Skills readers |
 | `claude` | `.claude/skills/` | Claude Code (and Cursor) |
 | `cursor` | `.cursor/skills/` | Cursor |
 | `all` | `.agents/skills/` and `.claude/skills/` | Codex, Cursor and Claude Code at once (Cursor reads both folders) |
@@ -77,6 +77,16 @@ To preconfigure a repository for your team, add this to its `.claude/settings.js
 ### Codex
 
 Codex reads skills from `.agents/skills/` in the repository (and in parent folders up to the repository root) and from `~/.agents/skills/` for your user.
+
+### Devin
+
+Devin Local (in Devin Desktop) and Devin CLI read skills from `.agents/skills/` in the project and from `~/.agents/skills/` for your user. From your project root, run:
+
+```bash
+npx @nestjs/skills add
+```
+
+Verify the installed skills with `devin skills list` from the same project, or in Devin Desktop under **Customize → Skills**. Add `--global` to install for every project on your machine. See the [official Devin skills documentation](https://docs.devin.ai/cli/extensibility/skills/overview).
 
 ### Cursor
 
