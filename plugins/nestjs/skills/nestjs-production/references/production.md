@@ -22,7 +22,6 @@ app.enableShutdownHooks();
 
 const server = app.getHttpServer();
 server.keepAliveTimeout = 65_000; // longer than the load balancer's idle timeout (AWS ALB: 60 s); Node's default is 5 s
-server.headersTimeout = 66_000; // must stay above keepAliveTimeout
 
 await app.listen(process.env.PORT ?? 3000, '0.0.0.0');
 ```
