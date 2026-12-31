@@ -15,6 +15,7 @@ Each skill is a folder with a `SKILL.md` that holds its rules, plus `references/
 | `nestjs-feature` | adding or changing endpoints: where code goes, modules and providers, validation (Zod with `@Body({ schema })` or class-validator), status codes, errors, HTTP options, Server-Sent Events |
 | `nestjs-auth` | adding or changing authentication or authorization: `@nestjs/authentication` (passwords, sessions, tokens, API keys) and `@nestjs/authorization` (policies) |
 | `nestjs-data` | adding or changing persistence: `@nestjs/drizzle` and `@nestjs/typeorm`, migrations, safe updates, paging, transactions |
+| `nestjs-mikro-orm` | using MikroORM in NestJS services and workers, reviewing transactions and tuning queries |
 | `nestjs-testing` | writing, running or fixing tests: unit, service and end-to-end tests, overriding providers and global guards, signing test users in |
 | `nestjs-production` | preparing for production: configuration, logs, observability with NestJS Observe, health checks, rate limiting, OpenAPI, shutdown, deployment |
 

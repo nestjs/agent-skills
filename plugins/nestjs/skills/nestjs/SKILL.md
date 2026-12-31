@@ -58,6 +58,7 @@ When a task says how to test, follow it. When it says nothing, cover the behavio
 - `nestjs-feature`: modules, controllers, services, validation (Zod with `@Body({ schema })`, or class-validator), status codes, error bodies, Server-Sent Events.
 - `nestjs-auth`: `@nestjs/authentication` and `@nestjs/authorization`.
 - `nestjs-data`: `@nestjs/drizzle` and `@nestjs/typeorm`.
+- `nestjs-mikro-orm`: MikroORM request contexts, transactions and query performance.
 - `nestjs-testing`: unit and e2e tests.
 - `nestjs-production`: config, logging, observability (NestJS Observe), health checks, rate limiting, OpenAPI, shutdown, deployment.
 
